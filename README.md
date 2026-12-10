@@ -39,3 +39,14 @@ Completed – Initial version.
 Author
 
 Student Developer
+
+## Screenshots
+
+### Internship Board
+![Internship Board](internship-board.png)
+
+### Search Results
+![Search Results](search-results.png)
+
+### Mobile View
+![Mobile View](mobile-view.png)
